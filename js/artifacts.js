@@ -24,21 +24,21 @@ const quotes = [
 ];
 
 const images = [
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact01.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact02.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact03.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact04.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact05.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact06.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact07.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact08.jpg" },
-  { link: "harriet", path: "/assets/artifacts/harrietArtifact09.png" },
-  { link: "henrietta", path: "/assets/artifacts/henriettaArtifact01.jpg" },
-  { link: "henrietta", path: "/assets/artifacts/henriettaArtifact02.jpg" },
-  { link: "henrietta", path: "/assets/artifacts/henriettaArtifact03.jpeg" },
-  { link: "henrietta", path: "/assets/artifacts/henriettaArtifact04.png" },
-  { link: "henrietta", path: "/assets/artifacts/henriettaArtifact05.png" },
-  { link: "henrietta", path: "/assets/artifacts/henriettaArtifact06.png" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact01.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact02.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact03.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact04.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact05.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact06.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact07.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact08.jpg" },
+  { link: "harriet", path: "assets/artifacts/harrietArtifact09.png" },
+  { link: "henrietta", path: "assets/artifacts/henriettaArtifact01.jpg" },
+  { link: "henrietta", path: "assets/artifacts/henriettaArtifact02.jpg" },
+  { link: "henrietta", path: "assets/artifacts/henriettaArtifact03.jpeg" },
+  { link: "henrietta", path: "assets/artifacts/henriettaArtifact04.png" },
+  { link: "henrietta", path: "assets/artifacts/henriettaArtifact05.png" },
+  { link: "henrietta", path: "assets/artifacts/henriettaArtifact06.png" },
 ];
 
 const SPAWN_INTERVAL = 2500; // ms between new items

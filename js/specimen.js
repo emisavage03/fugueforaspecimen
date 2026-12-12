@@ -411,12 +411,12 @@ async function setup() {
 
   stageCount = max(1, (config.texts || []).length);
 
-  slicer = await loadImage("/assets/mindmatter/scalpel.png");
+  slicer = await loadImage("assets/mindmatter/scalpel.png");
   slicer.resize(25, 25);
   slicer.filter(INVERT);
 
-  basicFont = await loadFont("/assets/fonts/DeFonte reduced Normale.otf");
-  displayFont = await loadFont("/assets/fonts/FancyCardText.ttf");
+  basicFont = await loadFont("assets/fonts/DeFonte reduced Normale.otf");
+  displayFont = await loadFont("assets/fonts/FancyCardText.ttf");
   basicFontStack = fontStack(basicFont);
   displayFontStack = fontStack(displayFont);
   textFont(basicFontStack);   // also used by the hint text and counters in draw()
@@ -426,9 +426,9 @@ async function setup() {
   noCursor();
 
   if (thisId === 'mind') {
-    specimenPath = '/body.html';
+    specimenPath = 'body.html';
   } else {
-    specimenPath = '/mind.html';
+    specimenPath = 'mind.html';
   }
   otherSpecimen = createA(specimenPath, 'To the other Specimen...');
   otherSpecimen.position(width / 2, height - 250);
