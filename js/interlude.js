@@ -8,7 +8,7 @@ async function setup() {
   describe("The phrase 'It doesn't end here.' appearing at random grid positions on a gray background.");
   pickMessages();
 
-  basicFont = await loadFont("assets/fonts/DeFonte reduced Normale.otf");
+  basicFont = await loadFont("../assets/fonts/DeFonte reduced Normale.otf");
 
 }
 

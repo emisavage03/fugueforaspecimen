@@ -8,8 +8,8 @@ let mindstart, bodystart, leftBody, rightBody;
 
 async function setup() {
   simpleShader = await loadShader("js/basic.vert", "/js/basic.frag");
-  bgImg1 = await loadImage("assets/HarrietCole.jpg");
-  bgImg2 = await loadImage("assets/HelaCells.jpg");
+  bgImg1 = await loadImage("../assets/HarrietCole.jpg");
+  bgImg2 = await loadImage("../assets/HelaCells.jpg");
 
   createCanvas(windowWidth, windowHeight, WEBGL);
   
