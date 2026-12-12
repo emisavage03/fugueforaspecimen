@@ -108,7 +108,7 @@ class FallingItem {
     this.y = y;
     this.fallSpeed = 1;
 
-    this.anchor = createA(data.link + ".html", "");
+    this.anchor = createA("whotheyare.html", "");
     this.anchor.addClass("artifact");
     this.anchor.style("display", "block");
     this.anchor.style("text-decoration", "none");

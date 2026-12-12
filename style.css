@@ -1,10 +1,10 @@
 :root {
-  --accent-color: rgb(229, 0, 126);
+  --accent-color: rgb(255, 155, 190);
 }
 
 @font-face {
   font-family: "display";
-  src: url("assets/fonts/SchmaleAnzeigenschriftZier.ttf");
+  src: url("assets/fonts/FancyCardText.ttf");
 }
 
 @font-face {
@@ -32,21 +32,21 @@ video {
 canvas {
   position: absolute;
   top: 0;
- 
+
 }
 
 h1 {
-  font-family: "display", serif;
-  font-size: 150px;
+  font-family: "display", "serif";
+  font-size: 250px;
   padding: 0px;
   margin: 0px;
   color: var(--accent-color);
-  line-height: 90%;
+  line-height: 50%;
   font-weight: lighter;
 }
 
 p {
-  font-family: "text";
+  font-family: "text", "Helvetica";
   font-size: 32px;
   margin: 0px;
   padding: 0px;
@@ -99,7 +99,7 @@ button:hover {
 /* hover blur */
 div#start,
 #music,
-#psych, 
+#psych,
 .artifact {
   filter: blur(12px);
   transition: filter 1s ease;
@@ -189,7 +189,8 @@ div#bodyPanel {
   /* border: 2px solid yellow; */
 }
 
-#psych a, #music a {
+#psych a,
+#music a {
   text-decoration: none;
   cursor: default;
 }
@@ -198,6 +199,7 @@ div#bodyPanel {
   display: grid;
   order: 2;
 }
+
 /* 
 h1 a {
   border: 2px solid;
@@ -208,7 +210,7 @@ h1 a {
 }
 
 #defMusic {
- order: 3;
+  order: 3;
 }
 
 #defPsych,
@@ -220,8 +222,8 @@ h1 a {
 }
 
 #definition img {
-width: 25vw;
-padding-top: 10px;
+  width: 25vw;
+  padding-top: 10px;
 }
 
 #definition h2 {
@@ -242,7 +244,8 @@ padding-top: 10px;
   text-align: right;
 }
 
-#musicVid, #psychVid {
+#musicVid,
+#psychVid {
   opacity: 1;
   position: absolute;
   top: 50%;
@@ -253,8 +256,41 @@ padding-top: 10px;
 
 #psychVid {
   mix-blend-mode: lighten;
-
 }
+
+
+/* ---------------- INTERLUDE PG ---------------- */
+
+#interlude {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 100%; 
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+#interlude h1 {
+  font-size: 20vw;
+  padding-bottom: 5%;
+}
+
+#interlude p {
+  position: absolute;
+  top: 70%;
+  filter: opacity(0) blur(12px);
+  transition: filter 1s ease;
+  font-size: 48px;
+}
+
+#interlude p:hover {
+  filter: opacity(1) blur(0px);
+  transition: filter 1s ease;
+}
+
 
 /* ---------------- ARTIFACT PG ---------------- */
 
@@ -290,7 +326,7 @@ h1#caption {
 }
 
 #artifactVid {
-    opacity: 1;
+  opacity: 1;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -298,3 +334,49 @@ h1#caption {
   height: 90%;
 }
 
+/* ---------------- CONCLUSION PG ---------------- */
+
+#conclusion {
+  /* border: 3px solid yellow; */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-flow: row;
+  gap: 10px;
+  height: 100vh;
+}
+
+#conclusion h1 {
+  font-size: 150px;
+  /* border: 1px solid green; */
+  text-wrap: balance;
+  text-align: center;
+  /* position: sticky;
+  top: 0;
+  background-color: black; */
+  padding: 15px;
+}
+
+#conclusion p {
+  padding: 35px;
+  font-size: 22px;
+ 
+}
+
+#harrietcole, #henriettalacks {
+  overflow-y: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-color) rgb(40, 40, 40);
+  height: 100vh;
+}
+
+#closing {
+  grid-column: 1 / 3;
+  padding: 5%;
+}
+
+#closing h2 {
+  min-width: 100%;
+  text-align: center;
+  /* border: 2px solid green; */
+  font-size: 30px;
+}
