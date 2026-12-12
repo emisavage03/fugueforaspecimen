@@ -1,23 +1,18 @@
 :root {
-  --accent-color: rgb(229, 0, 65);
+  --accent-color: rgb(229, 0, 126);
 }
 
 @font-face {
   font-family: "display";
-  src: url("assets//fonts/Blackletter.TTF");
+  src: url("assets/fonts/SchmaleAnzeigenschriftZier.ttf");
 }
 
 @font-face {
   font-family: "text";
-  src: url("assets/fonts/Gaussian Blur.ttf")
+  src: url("assets/fonts/DeFonte\ reduced\ Normale.otf");
 }
 
-@font-face {
-  font-family: "text italic";
-  src: url("assets/fonts/Gaussian Blur Italic.ttf")
-}
-
-/* general */
+/* ---------------- GENERAL!! ---------------- */
 
 body {
   margin: 0;
@@ -30,26 +25,24 @@ body {
 
 
 video {
-  /* border: 2px solid blue; */
-  height: 120vh;
+  height: 100vh;
   pointer-events: none;
 }
 
 canvas {
   position: absolute;
   top: 0;
-  z-index: -1;
+ 
 }
 
 h1 {
-  font-family: "display";
-  font-weight: 100;
-  font-size: 200px;
+  font-family: "display", serif;
+  font-size: 150px;
   padding: 0px;
   margin: 0px;
   color: var(--accent-color);
   line-height: 90%;
-
+  font-weight: lighter;
 }
 
 p {
@@ -57,7 +50,7 @@ p {
   font-size: 32px;
   margin: 0px;
   padding: 0px;
-
+  cursor: default;
 }
 
 a {
@@ -74,11 +67,9 @@ a:hover {
 }
 
 
-
 #controls {
   position: absolute;
   font-family: "text";
-  /* border: 3px solid green; */
   align-items: center;
   justify-content: center;
   display: flex;
@@ -86,7 +77,7 @@ a:hover {
   gap: 15px;
   width: 100%;
   z-index: 10;
-
+  padding-top: 10px;
 }
 
 button {
@@ -105,23 +96,40 @@ button:hover {
   background: var(--accent-color);
 }
 
-/* index pg */
+/* hover blur */
+div#start,
+#music,
+#psych, 
+.artifact {
+  filter: blur(12px);
+  transition: filter 1s ease;
+}
+
+
+div#start:hover,
+#music:hover,
+#psych:hover,
+.artifact {
+  filter: blur(0em);
+  transition: filter 1s ease;
+}
+
+
+/* ---------------- INDEX PAGE!! ---------------- */
 
 div#titleBox {
-  /* border: 2px solid orchid; */
   position: absolute;
   display: grid;
   grid-template-columns: auto auto;
-  gap: 20px;
-  width: 60%;
+  gap: 50px;
+  width: 50%;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  
+  z-index: 2;
 }
 
 #titleBox h1 {
-  /* border: 1px dashed lightcoral; */
   margin-bottom: 30px;
 }
 
@@ -130,19 +138,11 @@ div#start {
   display: grid;
   grid-template-columns: 1fr 1fr;
   margin: 0px;
-  
 }
 
 
-/* hover blur */
-div#start, #music, #psych {
-  filter: opacity(1) blur(12px);
-  transition: filter 1s ease;
-}
-
-div#start:hover, #music:hover, #psych:hover {
-  filter: opacity(1) blur(0em);
-  transition: filter 1s ease;
+#start a {
+  background-color: black;
 }
 
 #titleBox p {
@@ -151,7 +151,6 @@ div#start:hover, #music:hover, #psych:hover {
   text-align: center;
   align-content: center;
   margin: 0px;
- 
 }
 
 div#bodyPanel {
@@ -160,102 +159,142 @@ div#bodyPanel {
   position: absolute;
   width: 105%;
   justify-content: space-between;
-  left: -2.5%;
-  height: 120%;
-  top: -10%;
-}
-
-#left,
-#right {
-  mix-blend-mode: lighten;
+  right: -2.5%;
+  mix-blend-mode: screen;
 }
 
 #right {
   transform: rotate(180deg);
 }
 
-
-/* definition page */
-
+/* ---------------- FUGUE PG ---------------- */
 
 
 #definition {
   position: absolute;
-  display: grid;
+  z-index: 3;
+  display: flex;
+  flex-direction: row;
   top: 50%;
-  left: 5%;
-  width: 90%;
-  min-height: 70%; 
   transform: translateY(-50%);
-  gap: 20px;
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(2, auto);
+  width: 90%;
+  height: calc(100vh - 250px);
+  gap: 50px;
   padding: 0px;
-  /* border: 1px dashed fuchsia; */
+  padding-left: 5%;
+  padding-right: 5%;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, black 15%, rgba(255, 255, 255, 0), black 85%);
+  /* border: 2px solid yellow; */
 }
 
+#psych a, #music a {
+  text-decoration: none;
+  cursor: default;
+}
 
 #entry {
   display: grid;
-  align-content: start;
- grid-column: 2 / 3;
- justify-content: center;
-  grid-row: 1 / 2;
-  padding-bottom: 15%;
- 
+  order: 2;
 }
-
-
 /* 
-#definition div {
-  border: 2px solid salmon;
+h1 a {
+  border: 2px solid;
 } */
 
-#defPsych{
-  grid-row: 1 / 2;
-  grid-column: 1 / 2;
+#defPsych {
+  order: 1;
 }
 
-#defMusic{
-  grid-row: 1 / 2;
-  grid-column: 3 / 4;
+#defMusic {
+ order: 3;
 }
 
-#defPsych, #defMusic {
+#defPsych,
+#defMusic {
   display: grid;
-  align-content: end;
-  justify-content: center;
+  align-content: start;
+  justify-items: center;
+  /* align-self: start; */
 }
 
 #definition img {
-  filter: invert();
+width: 25vw;
+padding-top: 10px;
 }
 
 #definition h2 {
- text-align: center;
+  text-align: center;
   margin: 0px;
-   font-size: 60px;
+  font-size: 42px;
 }
 
-#music, #psych {
-  /* border: 2px solid blueviolet; */
- grid-row: 2 / 3;
-  text-wrap: balance;
- 
-  margin-left: 7%;
-  margin-right: 7%;
-}
-
+#music,
 #psych {
-
-grid-column: 1 / 2;
+  text-wrap: balance;
+  margin-left: 10%;
+  margin-right: 10%;
+  height: max(max-content, 500px);
 }
 
 #music {
   text-align: right;
-  grid-column: 3 / 4;
- 
+}
+
+#musicVid, #psychVid {
+  opacity: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: calc(100vh - 250px);
+}
+
+#psychVid {
+  mix-blend-mode: lighten;
+
+}
+
+/* ---------------- ARTIFACT PG ---------------- */
+
+a.artifact {
+  filter: blur(.25em);
+  transition: filter ease 1s;
+}
+
+a.artifact:hover {
+  filter: blur(0px);
+  transition: filter ease 1s;
+}
+
+a.artifact p:hover {
+  cursor: pointer;
 }
 
 
+h1#caption {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0px;
+  z-index: 3;
+  font-size: 30px;
+  font-weight: normal;
+  text-align: center;
+  text-wrap: pretty;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  font-family: "text";
+}
+
+#artifactVid {
+    opacity: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 90%;
+}
 
