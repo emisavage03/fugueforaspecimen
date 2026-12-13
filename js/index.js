@@ -7,7 +7,7 @@ let posX, posY, start;
 let mindstart, bodystart, leftBody, rightBody;
 
 async function setup() {
-  simpleShader = await loadShader("basic.vert", "basic.frag");
+  simpleShader = await loadShader("./js/basic.vert", "./js/basic.frag");
   bgImg1 = await loadImage("../assets/index/HarrietCole.jpg");
   bgImg2 = await loadImage("../assets/index/HelaCells.jpg");
 
