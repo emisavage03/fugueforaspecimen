@@ -411,7 +411,7 @@ async function setup() {
 
   stageCount = max(1, (config.texts || []).length);
 
-  slicer = await loadImage("../assets/mindmatter/scalpel.png");
+  slicer = await loadImage("../assets/specimen/scalpel.png");
   slicer.resize(25, 25);
   slicer.filter(INVERT);
 
