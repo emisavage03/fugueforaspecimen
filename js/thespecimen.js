@@ -426,9 +426,9 @@ async function setup() {
   noCursor();
 
   if (thisId === 'mind') {
-    specimenPath = 'body.html';
+    specimenPath = 'thebody.html';
   } else {
-    specimenPath = 'mind.html';
+    specimenPath = 'themind.html';
   }
   otherSpecimen = createA(specimenPath, 'To the other Specimen...');
   otherSpecimen.position(width / 2, height - 250);
